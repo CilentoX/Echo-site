@@ -11,13 +11,13 @@ services:
       - traefik.docker.network=dokploy-network
       # HTTP → HTTPS redirect
       - traefik.http.routers.eco-site-http.rule=Host(`echoapp.litteris.online`)
-      - traefik.http.routers.eco-site-http.entrypoints=http
+      - traefik.http.routers.eco-site-http.entrypoints=web
       - traefik.http.routers.eco-site-http.middlewares=eco-site-https-redirect
       - traefik.http.middlewares.eco-site-https-redirect.redirectscheme.scheme=https
       - traefik.http.middlewares.eco-site-https-redirect.redirectscheme.permanent=true
       # HTTPS router
       - traefik.http.routers.eco-site.rule=Host(`echoapp.litteris.online`)
-      - traefik.http.routers.eco-site.entrypoints=https
+      - traefik.http.routers.eco-site.entrypoints=websecure
       - traefik.http.routers.eco-site.tls=true
       - traefik.http.services.eco-site.loadbalancer.server.port=80
 
