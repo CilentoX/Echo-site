@@ -1,0 +1,12 @@
+{
+  "version": "0.1.26",
+  "notes": "Validação JWT no keyring, atalhos globais nativos, proteção contra encerramento prematuro em uploads e correção de CORS no SSO",
+  "pub_date": "2026-12-11T14:16:33.277Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "",
+      "url": "https://echo-system.vercel.app/releases/Echo_0.1.26_x64-setup.exe",
+      "checksum": "54VOt8ZaMNXBsso+y4bpdPBpS+e89lhCUz6fO5nYFE8="
+    }
+  }
+}
