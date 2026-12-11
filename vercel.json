@@ -1,0 +1,22 @@
+
+{
+  "rewrites": [
+    { "source": "/releases/:path*", "destination": "/releases/:path*" }
+  ],
+  "headers": [
+    {
+      "source": "/releases/latest.json",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" },
+        { "key": "Content-Type", "value": "application/json" }
+      ]
+    },
+    {
+      "source": "/releases/*.exe",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    }
+  ]
+}
+
