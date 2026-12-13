@@ -5,7 +5,7 @@
   "platforms": {
     "windows-x86_64": {
       "signature": "RUQ7f12y1+JMPTVUHTS7px81G67UPgqYaRhT+5MF/T/lFTtVu2OlVfdun/86MdggSoWnxHRGqsTAGPWxCJr2JoZL5Ilux8XPzAQ=\ntrusted comment: timestamp:1796998958\tfile:Echo_0.1.26_x64-setup.exe\thashed",
-      "url": "https://echo-system.vercel.app/Echo_0.1.26_x64-setup.exe",
+      "url": "https://github.com/CilentoX/Echo/releases/download/v0.1.26/Echo_0.1.26_x64-setup.exe",
       "checksum": "54VOt8ZaMNXBsso+y4bpdPBpS+e89lhCUz6fO5nYFE8="
     }
   }
