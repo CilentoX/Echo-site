@@ -1,12 +1,14 @@
+
 {
-  "version": "0.1.26",
-  "notes": "Validação JWT no keyring, atalhos globais nativos, proteção contra encerramento prematuro em uploads e correção de CORS no SSO",
-  "pub_date": "2026-12-11T14:23:31.827Z",
+  "version": "0.1.27",
+  "notes": "Correcao de canais de voz, auto-update funcional, persistencia de login e melhorias de UI",
+  "pub_date": "2026-12-13T22:29:07.987Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "RUQ7f12y1+JMPTVUHTS7px81G67UPgqYaRhT+5MF/T/lFTtVu2OlVfdun/86MdggSoWnxHRGqsTAGPWxCJr2JoZL5Ilux8XPzAQ=\ntrusted comment: timestamp:1796998958\tfile:Echo_0.1.26_x64-setup.exe\thashed",
-      "url": "https://github.com/CilentoX/Echo/releases/download/v0.1.26/Echo_0.1.26_x64-setup.exe",
-      "checksum": "54VOt8ZaMNXBsso+y4bpdPBpS+e89lhCUz6fO5nYFE8="
+      "signature": "untrusted comment: signature from minisign secret key\nLw3KQ+81UMhhsR+6oeXUHHoHzkCgPgj1Hx3MrRnX7LsvCapq9gAEYYRaF9ci5xzEr+ndR3Abp6N0M9CwEgSmAg==\ntrusted comment: timestamp:1797200947\tfile:Echo_0.1.27_x64-setup.exe\thashed\nr4NAePNuBwESYADvNVLI5rrOcnRwBN7y+b1JNLW1eXoJjw5Moz5FqfV0qdV1ZApuhM7I3OvngUo+Ck1V7hFRCg==",
+      "url": "https://github.com/CilentoX/Echo/releases/download/v0.1.27/Echo_0.1.27_x64-setup.exe",
+      "checksum": "us0n2UPc4x57fJEMNPZq84a9TxYPD5ONxpCxdH/BlSA="
     }
   }
 }
+
