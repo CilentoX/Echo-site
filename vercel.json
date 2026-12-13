@@ -1,7 +1,6 @@
-
 {
   "rewrites": [
-    { "source": "/releases/:path*", "destination": "/releases/:path*" }
+    { "source": "/releases/(.*)", "destination": "/releases/$1" }
   ],
   "headers": [
     {
@@ -12,11 +11,10 @@
       ]
     },
     {
-      "source": "/releases/*.exe",
+      "source": "/releases/(.*\\.exe)",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
       ]
     }
   ]
 }
-
