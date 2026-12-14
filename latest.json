@@ -1,12 +1,12 @@
 {
-  "version": "0.1.28",
+  "version": "0.1.29",
   "notes": "Correcao de canais de voz, auto-update funcional, persistencia de login e melhorias de UI",
-  "pub_date": "2026-12-13T23:32:11.859Z",
+  "pub_date": "2026-12-14T00:48:37.209Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "untrusted comment: signature from minisign secret key\n9KRJwxtXywQ+vt3PbUu8qgy+yJzvmEk8WrToKB5ccC1QnQ2lqdnTs2WNKC+ybRTixnwxzcYZ4VLYvswVLrtKAA==\ntrusted comment: timestamp:1797204731\tfile:Echo_0.1.28_x64-setup.exe\thashed\n600L51fcNyC/uRFaPys71MactpNfZ4PrscQmnRoMfQgJuxUtkuZIKXom3avco1zm47B4S9YnpbbaWcc3vftxAQ==",
-      "url": "https://github.com/CilentoX/Echo/releases/download/v0.1.28/Echo_0.1.28_x64-setup.exe",
-      "checksum": "+QIxuAvdvjayiYiRagLTzxrJ4xU6SgkV4gXzxvimrJY="
+      "signature": "untrusted comment: signature from minisign secret key\n/wdfTzzSVLoo0+6gId+gT0G++x2C7HZEzH8gfeIVOqIC2o/sU0VnNfYVZHoznKf/c2wSgLfVjsZPmqgTqUfUAQ==\ntrusted comment: timestamp:1797209317\tfile:Echo_0.1.29_x64-setup.exe\thashed\n0beUd2gsbBHlftp6mOI6YRckqGmY22q+y5c8eaZm8yzeEgx2+b+KreWYWREOi0wGbiA/vxndaoKVuPbu+sdXCQ==",
+      "url": "https://github.com/CilentoX/Echo/releases/download/v0.1.29/Echo_0.1.29_x64-setup.exe",
+      "checksum": "jdx1bQkuchm3S3YN4jKmPxVXHCDvz6DiEBLoish5OJs="
     }
   }
 }
