@@ -1,12 +1,11 @@
 {
-  "version": "0.1.29",
-  "notes": "Correcao de canais de voz, auto-update funcional, persistencia de login e melhorias de UI",
-  "pub_date": "2026-12-14T00:48:37.209Z",
+  "version": "0.1.30",
+  "notes": "Echo v0.1.30: Migração completa para LiveKit SFU, remoção do WebRTC Mesh (1994 linhas), validação de guild membership em tokens de voz, persistência de estado de voz no PostgreSQL via Prisma, roadmap atualizado.",
+  "pub_date": "2026-12-17T17:43:36.189Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "untrusted comment: signature from minisign secret key\n/wdfTzzSVLoo0+6gId+gT0G++x2C7HZEzH8gfeIVOqIC2o/sU0VnNfYVZHoznKf/c2wSgLfVjsZPmqgTqUfUAQ==\ntrusted comment: timestamp:1797209317\tfile:Echo_0.1.29_x64-setup.exe\thashed\n0beUd2gsbBHlftp6mOI6YRckqGmY22q+y5c8eaZm8yzeEgx2+b+KreWYWREOi0wGbiA/vxndaoKVuPbu+sdXCQ==",
-      "url": "https://github.com/CilentoX/Echo/releases/download/v0.1.29/Echo_0.1.29_x64-setup.exe",
-      "checksum": "jdx1bQkuchm3S3YN4jKmPxVXHCDvz6DiEBLoish5OJs="
+      "signature": "untrusted comment: signature from minisign secret key\r\nRUQ7f12y1+JMPUYBDAEVLcd3Ks86F3biz0zsL7UZWSj76mkin0QMWqPqGxCip/B1blPABKkx19d3M5TtEdeGi0mmmlj6JJJi8wI=\r\ntrusted comment: timestamp:1797529160\tfile:apps/desktop/release/Echo_0.1.30_x64-setup.exe\thashed\r\ne44ISHXeCvttO8hvmAofR8r2R7zl3NXtCI7gBKKHIxUec450qJCU8wkX0d4psGo8X0No8O7Hk2mzFM9n9UJEBg==",
+      "url": "https://github.com/CilentoX/Echo/releases/download/v0.1.30/Echo_0.1.30_x64-setup.exe"
     }
   }
 }
