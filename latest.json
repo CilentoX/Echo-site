@@ -1,10 +1,10 @@
 {
   "version": "0.1.30",
   "notes": "Echo v0.1.30: Migração completa para LiveKit SFU, remoção do WebRTC Mesh (1994 linhas), validação de guild membership em tokens de voz, persistência de estado de voz no PostgreSQL via Prisma, roadmap atualizado.",
-  "pub_date": "2026-12-17T17:43:36.189Z",
+  "pub_date": "2026-12-17T18:36:05.947Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "untrusted comment: signature from minisign secret key\r\nRUQ7f12y1+JMPUYBDAEVLcd3Ks86F3biz0zsL7UZWSj76mkin0QMWqPqGxCip/B1blPABKkx19d3M5TtEdeGi0mmmlj6JJJi8wI=\r\ntrusted comment: timestamp:1797529160\tfile:apps/desktop/release/Echo_0.1.30_x64-setup.exe\thashed\r\ne44ISHXeCvttO8hvmAofR8r2R7zl3NXtCI7gBKKHIxUec450qJCU8wkX0d4psGo8X0No8O7Hk2mzFM9n9UJEBg==",
+      "signature": "untrusted comment: signature from minisign secret key\nRUQ7f12y1+JMPUYBDAEVLcd3Ks86F3biz0zsL7UZWSj76mkin0QMWqPqGxCip/B1blPABKkx19d3M5TtEdeGi0mmmlj6JJJi8wI=\ntrusted comment: timestamp:1797532557\tfile:Echo_0.1.30_x64-setup.exe\thashed\nhWtQxPA2qSJLnrrmH/XUlpB+EA/Ixwd1l6FEqdXs+RjIitLxhxWafx7zIfpvPE4Zt93i7bGZ2+C7+6BskwVTDg==",
       "url": "https://github.com/CilentoX/Echo/releases/download/v0.1.30/Echo_0.1.30_x64-setup.exe"
     }
   }
